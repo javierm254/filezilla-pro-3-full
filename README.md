@@ -62,3 +62,4 @@ Set your default filetype rules before the first upload, mapping images and arch
 FileZilla is a trademark of its respective owner. FileZilla Pro 3 Full is distributed by its vendor, and this page is an independent write-up. Transfer behavior, cloud support, and interface details can differ between releases and license editions.
 
 <!-- m:599602db86 -->
+
